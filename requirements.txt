@@ -1,0 +1,10 @@
+# 核心依赖
+langchain>=0.2.0
+langchain-ollama>=1.0.0
+langchain-chroma>=0.1.0
+chromadb>=0.4.22,<0.5.0  # 避免 0.5+ 的兼容问题
+pypdf>=4.0.0
+
+# 可选：用于未来扩展（如 OCR、Web UI）
+# unstructured>=0.10.12
+# streamlit>=1.30.0
